@@ -1,0 +1,110 @@
+{
+  "timestamp_utc": "2026-12-20T17:17:06.217823+00:00",
+  "environment": {
+    "nvidia_smi": [
+      {
+        "name": "NVIDIA GeForce RTX 3070",
+        "vram_total_mib": 8192
+      }
+    ],
+    "torch_version": "2.11.0+cu128",
+    "cuda_available": true,
+    "gpu_name": "NVIDIA GeForce RTX 3070",
+    "vram_total_mib": 8191.5,
+    "backend": "torch",
+    "device": "cuda:0"
+  },
+  "repeats": 3,
+  "cases": [
+    {
+      "case": "matmul",
+      "size": 512,
+      "channels": null,
+      "status": "ok",
+      "samples_ms": [
+        0.10629999997036066,
+        0.07119999997939885,
+        0.06839999997509949
+      ],
+      "median_ms": 0.07119999997939885,
+      "peak_vram_mib": 11.125,
+      "throughput": 3770.160899967271,
+      "unit": "GFLOP/s"
+    },
+    {
+      "case": "matmul",
+      "size": 1024,
+      "channels": null,
+      "status": "ok",
+      "samples_ms": [
+        0.24780000001101143,
+        0.2376999999569307,
+        0.2408999999943262
+      ],
+      "median_ms": 0.2408999999943262,
+      "peak_vram_mib": 20.125,
+      "throughput": 8914.419460566953,
+      "unit": "GFLOP/s"
+    },
+    {
+      "case": "matmul",
+      "size": 2048,
+      "channels": null,
+      "status": "ok",
+      "samples_ms": [
+        1.4960999999971136,
+        1.4883999999710795,
+        1.4896000000135246
+      ],
+      "median_ms": 1.4896000000135246,
+      "peak_vram_mib": 56.125,
+      "throughput": 11533.209709884548,
+      "unit": "GFLOP/s"
+    },
+    {
+      "case": "image",
+      "size": 512,
+      "channels": 64,
+      "status": "ok",
+      "samples_ms": [
+        0.7684999999924003,
+        0.9282999999982167,
+        0.73000000003276
+      ],
+      "median_ms": 0.7684999999924003,
+      "peak_vram_mib": 200.125,
+      "throughput": 341.11125569628155,
+      "unit": "MPix/s"
+    },
+    {
+      "case": "image",
+      "size": 1024,
+      "channels": 64,
+      "status": "ok",
+      "samples_ms": [
+        2.7979000000186716,
+        2.724000000000615,
+        2.7253000000087013
+      ],
+      "median_ms": 2.7253000000087013,
+      "peak_vram_mib": 776.125,
+      "throughput": 384.75617363103225,
+      "unit": "MPix/s"
+    },
+    {
+      "case": "image",
+      "size": 2048,
+      "channels": 64,
+      "status": "ok",
+      "samples_ms": [
+        10.957599999983358,
+        10.983100000032664,
+        10.943999999994958
+      ],
+      "median_ms": 10.957599999983358,
+      "peak_vram_mib": 3080.125,
+      "throughput": 382.7757903196293,
+      "unit": "MPix/s"
+    }
+  ]
+}
